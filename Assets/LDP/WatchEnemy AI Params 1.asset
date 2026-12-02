@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp:StefDevs.LDP:Enemy_Params_so
   data:
     speedScale_calm: 0.003
-    speedScale_aggro: 1
+    speedScale_aggro: 0.9
     vision_maxDist_calm: 6
     vision_maxDist_aggro: 7
     aggroLossDelay: 2
